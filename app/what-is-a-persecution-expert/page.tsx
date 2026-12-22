@@ -42,7 +42,7 @@ export default function WhatIsAPersecutionExpertPage() {
         </p>
         <p className="mb-4 text-[#4a4246] leading-relaxed">
           Expert witnesses in immigration proceedings must maintain impartiality. Their primary duty is to the tribunal, not
-          the instructing party. Reports comply with Immigration Tribunal Practice Direction paragraph 10 (2023) and the
+          the instructing party. Reports comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 and the
           Adam Pipe Expert Reports guide (October 2025).
         </p>
         <p className="text-[#4a4246] leading-relaxed">

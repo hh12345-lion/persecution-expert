@@ -141,10 +141,10 @@ export const guides: Guide[] = [
     title: "Expert Report Standards Guide",
     metaTitle: "Expert Report Standards Guide | Immigration Tribunal 2025",
     metaDescription:
-      "Guide to Immigration Tribunal expert report standards. Practice Direction paragraph 10, Adam Pipe October 2025 guide, and instructing persecution experts.",
+      "Guide to Immigration Tribunal expert report standards. The 2024 Practice Direction, Adam Pipe October 2025 guide, and instructing persecution experts.",
     h1: "Expert Report Standards: A Solicitor's Guide",
     content: [
-      "Expert witnesses in immigration proceedings must maintain impartiality. Their primary duty is to the tribunal, not the instructing party. Reports must comply with Immigration Tribunal Practice Direction paragraph 10 (2023).",
+      "Expert witnesses in immigration proceedings must maintain impartiality. Their primary duty is to the tribunal, not the instructing party. Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
       "The Expert Reports in the Immigration Tribunal guide (October 2025) by Adam Pipe of No.8 Chambers brings together relevant material to assist in preparing high-quality expert evidence. It covers report structure, letters of instruction, and standards for written and oral evidence.",
       "A persecution expert report should contain: qualifications and methodology, sources used, country conditions relevant to the profile, persecution risk analysis, internal relocation analysis, the expert's opinion, and a statement of truth.",
     ],

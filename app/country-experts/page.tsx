@@ -7,9 +7,10 @@ import { persecutionTypes } from "@/data/persecution-types";
 import { photoFor } from "@/lib/page-photos";
 
 export const metadata = createMetadata({
-  title: "Country Expert Witness Network | Persecution Expert UK",
+  // Was: "Country Expert Witness Network | Persecution Expert UK"
+  title: "Country of Origin Expert | UK Asylum Appeals",
   description:
-    "Country-specific expert witness network for UK immigration tribunals. Nigeria, Pakistan, Africa, and Albania country experts linked to persecution framework analysis.",
+    "What a country of origin expert does in a UK asylum appeal, when you need a country expert report, what to ask, and specialist country experts for each region.",
   path: "/country-experts",
 });
 
@@ -21,10 +22,33 @@ export default function CountryExpertsPage() {
       <PageJsonLd breadcrumbs={crumbs} />
       <PageShell
         photo={photoFor("/country-experts")}
-        title="Country Expert Witness Network"
-        subtitle="Persecution Expert provides the thematic persecution framework. Country-specific analysis is handled by specialist country expert witnesses across our network."
+        // Was: title "Country Expert Witness Network"
+        title="Country of Origin Experts for UK Asylum Appeals"
+        subtitle="A country of origin expert gives the tribunal independent evidence on conditions in the appellant's home country. This page explains when you need one and where to find the right specialist."
         breadcrumbs={crumbs}
       >
+        <h2 className="text-xl font-bold text-[#3c3438]">What a country of origin expert does</h2>
+        <p className="mt-4 mb-4 text-[#4a4246] leading-relaxed">
+          Country experts are usually academics, researchers, journalists or former officials with long experience of one
+          country or region. In an asylum appeal they explain what is happening there and what it means for a person with
+          the appellant&apos;s profile. They do not decide whether the appellant is telling the truth. That is for the judge.
+        </p>
+        <h2 className="mt-10 text-xl font-bold text-[#3c3438]">When you need a country expert report</h2>
+        <ul className="mt-4 mb-4 list-disc space-y-2 pl-6 text-[#4a4246] leading-relaxed">
+          <li>The refusal says the account is implausible for that region or period</li>
+          <li>The Home Office note does not cover the appellant&apos;s ethnic group, party or occupation</li>
+          <li>Conditions have changed since the last country guidance case</li>
+          <li>The appeal depends on whether a named city would be safe</li>
+          <li>A document, custom or local authority needs explaining</li>
+        </ul>
+        <h2 className="mt-10 text-xl font-bold text-[#3c3438]">Country expert or persecution expert?</h2>
+        <p className="mt-4 mb-4 text-[#4a4246] leading-relaxed">
+          Choose a country expert if the dispute is about conditions in one place. Choose a persecution expert if it is
+          about the Convention ground, the seriousness of the harm or a pattern seen in several countries. Some appeals
+          need both, but the 20-page limit in the First-tier Tribunal is a good reason to keep each report to its own
+          questions.
+        </p>
+        <h2 className="mt-10 mb-4 text-xl font-bold text-[#3c3438]">Specialist country experts</h2>
         <p className="mb-4 text-[#4a4246] leading-relaxed">
           persecutionexpert.com is the thematic umbrella site covering Refugee Convention grounds, state protection,
           non-state actor persecution, and internal relocation methodology for UK immigration tribunal proceedings.

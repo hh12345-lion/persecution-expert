@@ -27,8 +27,8 @@ export default function GuidesPage() {
       >
         <p className="mb-8 text-[#4a4246] leading-relaxed">
           These guides cover persecution grounds analysis, state protection methodology, internal relocation, and the
-          instruction process for Legal Aid and privately funded cases. All guides align with Immigration Tribunal
-          Practice Direction paragraph 10 and the Adam Pipe October 2025 guide.
+          instruction process for Legal Aid and privately funded cases. All guides follow section 9 of
+          the First-tier Tribunal Practice Direction of 1 November 2024 and the Adam Pipe October 2025 guide.
         </p>
         <CardGrid
           items={guides.map((g) => ({

@@ -7,6 +7,8 @@ export type PersecutionType = {
   metaDescription: string;
   h1: string;
   content: string[];
+  /** Extra sections shown after the introduction. */
+  sections?: { heading: string; paragraphs?: string[]; bullets?: string[] }[];
   faqs: FAQ[];
   relatedCaseTypes: string[];
 };
@@ -41,14 +43,42 @@ export const persecutionTypes: PersecutionType[] = [
   {
     slug: "religious-persecution",
     title: "Religious Persecution",
-    metaTitle: "Religious Persecution Expert Witness UK | Asylum Tribunal Reports",
+    // Was: "Religious Persecution Expert Witness UK | Asylum Tribunal Reports"
+    metaTitle: "Religious Persecution Asylum Claims: Expert Witness",
     metaDescription:
       "Persecution expert reports on religious grounds for UK immigration tribunals. Conversion, apostasy, blasphemy accusations, minority religions, and Article 9 Qualification Directive analysis.",
-    h1: "Religious Persecution Expert Witness UK",
+    // Was: "Religious Persecution Expert Witness UK"
+    h1: "Religious Persecution in Asylum Claims",
     content: [
-      "Religion is a core Refugee Convention ground. Article 9 of the Qualification Directive (as implemented in UK law) defines acts of persecution for reasons of religion, including interference with religious practice, conversion, apostasy, and imputed religious identity.",
+      // Was:
+      // "Religion is a core Refugee Convention ground. Article 9 of the Qualification Directive (as implemented in UK law) defines acts of persecution for reasons of religion, including interference with religious practice, conversion, apostasy, and imputed religious identity.",
+      "Religion is one of the five Refugee Convention grounds. For claims made on or after 28 June 2022, sections 31 and 33 of the Nationality and Borders Act 2022 set out what counts as persecution and how religion is understood.",
       "Religious persecution claims frequently involve minority religions, conversion from one faith to another, apostasy accusations, and blasphemy charges. Persecution experts assess the authenticity of conversion from a country conditions perspective (not theological judgment), the risk to converts and minority believers in the specific country, and whether the appellant's religious identity is likely to be known or discovered on return.",
       "Blasphemy accusations require analysis of the specific accusation, the legal framework, whether acquittal provides genuine protection, and the risk from non-state actors such as mob violence and vigilante groups irrespective of any court outcome. Expert reports address state enforcement, societal discrimination, and protection failures.",
+    ],
+    sections: [
+      {
+        heading: "What is religious persecution?",
+        paragraphs: [
+          "Under section 33 of the 2022 Act, religion can include holding a belief or holding none, taking part in worship or staying away from it, other religious acts or expressions of view, and personal or community conduct based on belief. Atheists and people who have left a religion can therefore rely on it.",
+          "Not every restriction is persecution. Section 31 looks for a severe violation of a basic human right, or several measures that together have a similar effect.",
+        ],
+      },
+      {
+        heading: "Living openly, or quietly out of fear",
+        paragraphs: [
+          "The tribunal has to ask how the person would practise their faith on return, and why. If they would keep it hidden, and a material reason is fear of persecution, the claim may succeed. The Court of Appeal applied that approach to Ahmadis in WA (Pakistan) v SSHD [2019] EWCA Civ 302.",
+        ],
+      },
+      {
+        heading: "Questions for the expert",
+        bullets: [
+          "How do the authorities and local people treat this belief in the appellant’s own area?",
+          "What happens to a person known to have converted or left the faith?",
+          "How would the change become known, for example through family, work or an identity card?",
+          "Is there a part of the country where the person could live openly?",
+        ],
+      },
     ],
     faqs: [
       {
@@ -119,14 +149,40 @@ export const persecutionTypes: PersecutionType[] = [
   {
     slug: "racial-ethnic-persecution",
     title: "Racial & Ethnic Persecution",
-    metaTitle: "Racial & Ethnic Persecution Expert Witness UK | Asylum Tribunal",
+    // Was: "Racial & Ethnic Persecution Expert Witness UK | Asylum Tribunal"
+    metaTitle: "Ethnicity Expert Witness | Ethnic Persecution Claims",
     metaDescription:
       "Racial and ethnic persecution expert reports for UK immigration tribunals. Refugee Convention race ground, ethnic minority targeting, inter-ethnic violence, and diaspora community risk.",
-    h1: "Racial & Ethnic Persecution Expert Witness UK",
+    // Was: "Racial & Ethnic Persecution Expert Witness UK"
+    h1: "Ethnicity Expert Witness: Racial and Ethnic Persecution",
     content: [
       "Race and nationality are Refugee Convention grounds covering ethnic, racial, and national identity persecution. Claims may involve ethnic minority targeting, inter-ethnic violence, nationality-based discrimination, and diaspora ethnic communities at risk on return.",
       "Ethnic persecution frequently overlaps with political persecution where ethnicity is associated with a political cause. Persecution experts assess which ground or grounds apply and whether the Convention nexus is established for the specific claim profile.",
       "Where inter-ethnic violence is sufficiently serious and the state is unwilling or unable to protect the targeted group, it can constitute persecution. Expert analysis addresses the severity and systematicity of violence, the state's response, and whether internal relocation would provide genuine safety from ethnically targeted harm.",
+    ],
+    sections: [
+      {
+        heading: "What an ethnicity expert witness does",
+        paragraphs: [
+          "An ethnicity expert explains who a group is, how its members are recognised and how they are treated. The evidence can cover language, names, dress, clan or caste, home area and the history of a conflict.",
+          "It is not a test of the appellant’s identity by itself. The expert can say whether the details given fit what is known of the group, and the judge decides whether the person belongs to it.",
+        ],
+      },
+      {
+        heading: "Race and nationality in the 2022 Act",
+        paragraphs: [
+          "Section 33 of the Nationality and Borders Act 2022 says race may include colour, descent or membership of an ethnic group. Nationality is not limited to citizenship and may include a group defined by its cultural, ethnic or linguistic identity. The two grounds often overlap, and a claim can rely on both.",
+        ],
+      },
+      {
+        heading: "Common points in dispute",
+        bullets: [
+          "Whether the appellant belongs to the group",
+          "Whether the group is targeted, or suffers general insecurity like everyone else",
+          "Whether members can move safely to another region or city",
+          "Whether identity documents show ethnicity, and what that leads to at checkpoints",
+        ],
+      },
     ],
     faqs: [
       {
@@ -145,14 +201,48 @@ export const persecutionTypes: PersecutionType[] = [
   {
     slug: "particular-social-group",
     title: "Particular Social Group",
-    metaTitle: "Particular Social Group (PSG) Expert Witness UK | Asylum Law",
+    // Was: "Particular Social Group (PSG) Expert Witness UK | Asylum Law"
+    metaTitle: "Particular Social Group in Asylum Claims: UK Test",
     metaDescription:
       "PSG persecution expert reports for UK asylum tribunals. Social perception test, protected characteristics, trafficking victims, clan membership, and caste-based claims.",
-    h1: "Particular Social Group (PSG) Expert Witness UK",
+    // Was: "Particular Social Group (PSG) Expert Witness UK"
+    h1: "Particular Social Group in UK Asylum Claims",
     content: [
-      "Particular social group is the fifth Refugee Convention ground and the most analytically complex. UK law requires both a shared protected characteristic (immutable or fundamental to identity) and distinct social perception in the country of origin.",
+      // Was:
+      // "Particular social group is the fifth Refugee Convention ground and the most analytically complex. UK law requires both a shared protected characteristic (immutable or fundamental to identity) and distinct social perception in the country of origin.",
+      "A particular social group is one of the five Refugee Convention grounds. For claims made on or after 28 June 2022, section 33 of the Nationality and Borders Act 2022 requires two things: a shared characteristic, and a distinct identity in the country of origin.",
       "PSG claims encompass women facing gender-based persecution, trafficking victims, clan membership, caste and class-based groups, former military or police personnel, and other socially distinct groups. Persecution experts assess whether the claimed PSG meets both limbs of the test in the specific country context.",
       "The social perception test requires that the group is recognised as a distinct group in society, not merely a statistical category. Expert reports address country-specific social structures, documented targeting of the group, and the Convention nexus between group membership and the feared harm.",
+    ],
+    sections: [
+      {
+        heading: "The two conditions",
+        bullets: [
+          "Members share an innate characteristic, a common background that cannot be changed, or a characteristic or belief so fundamental to identity or conscience that they should not be forced to give it up",
+          "The group has a distinct identity in the country concerned, because the surrounding society sees it as different",
+        ],
+      },
+      {
+        heading: "Why the date of the claim matters",
+        paragraphs: [
+          "Section 33 applies to claims made on or after 28 June 2022 and says that both conditions must be met. For earlier claims, the Upper Tribunal held in DH (Particular Social Group: Mental Health) Afghanistan [2020] UKUT 223 (IAC) that the two should be read as alternatives. Check the date of claim before you draft the questions.",
+        ],
+      },
+      {
+        heading: "What a country expert adds",
+        paragraphs: [
+          "The second condition is a question about a society, which is where country evidence helps. The expert can show how the group is spoken about, named, excluded or singled out in law, the press and daily life. The same group may qualify in one country and not in another.",
+        ],
+      },
+      {
+        heading: "Questions for the expert",
+        bullets: [
+          "Does this society treat people with this characteristic as a separate group?",
+          "How would others know that the appellant belongs to it?",
+          "Is the harm feared because of membership, or for another reason such as money?",
+          "What protection is available in practice to members of the group?",
+        ],
+      },
     ],
     faqs: [
       {

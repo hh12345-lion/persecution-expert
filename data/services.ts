@@ -51,7 +51,7 @@ export const services: Service[] = [
     content: [
       "Religious persecution reports analyse whether an appellant faces persecution for reasons of religion under the Refugee Convention and Article 9 of the Qualification Directive. Claims encompass minority religion targeting, conversion, apostasy, blasphemy accusations, and interference with religious practice.",
       "Persecution experts assess the risk to converts and minority believers from a country conditions perspective, whether religious identity would be discovered on return, and state and non-state actor responses including mob violence irrespective of court outcomes.",
-      "Reports comply with Immigration Tribunal Practice Direction paragraph 10 and provide independent analysis that may go beyond CPIN summaries where the specific religious profile requires it.",
+      "Reports comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 and provide independent analysis that may go beyond CPIN summaries where the specific religious profile requires it.",
     ],
     faqs: [
       {

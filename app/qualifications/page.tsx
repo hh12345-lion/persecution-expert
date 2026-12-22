@@ -29,7 +29,7 @@ export default function QualificationsPage() {
         <p className="mt-4 mb-4 text-[#4a4246] leading-relaxed">
           Persecution expert witnesses hold academic expertise (PhD, MA in relevant disciplines including political science,
           law, sociology, human rights, and international relations), field research experience, and familiarity with UK
-          asylum law and tribunal practice. Experts comply with Immigration Tribunal Practice Direction paragraph 10 (2023)
+          asylum law and tribunal practice. Experts comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024
           and have prior tribunal acceptance records.
         </p>
         <ul className="mb-4 list-disc space-y-2 pl-6 text-[#4a4246] leading-relaxed">

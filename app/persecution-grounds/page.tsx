@@ -202,7 +202,7 @@ export default function PersecutionGroundsPage() {
         <h2 className="mt-10 text-2xl font-bold text-[#3c3438]">Expert Report Standards in the Immigration Tribunal</h2>
         <p className="mt-4 mb-4 text-[#4a4246] leading-relaxed">
           Expert witnesses in immigration proceedings must maintain impartiality. Their primary duty is to the tribunal,
-          not the instructing party. Reports must comply with Immigration Tribunal Practice Direction paragraph 10 (2023).
+          not the instructing party. Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.
         </p>
         <p className="mb-4 text-[#4a4246] leading-relaxed">
           Expert Reports in the Immigration Tribunal (October 2025), the Adam Pipe guide, brings together relevant material

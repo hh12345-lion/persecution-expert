@@ -34,7 +34,7 @@ const PROOF = [
   },
   {
     title: "Write for the tribunal",
-    body: "Independent analysis that meets Immigration Tribunal Practice Direction paragraph 10 and the Adam Pipe expert report guidance.",
+    body: "Independent analysis that follows section 9 of the First-tier Tribunal Practice Direction of 1 November 2024, within its 20-page limit.",
   },
 ];
 

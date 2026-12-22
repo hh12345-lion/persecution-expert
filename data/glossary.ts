@@ -64,7 +64,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     term: "Immigration Tribunal Practice Direction",
     slug: "immigration-tribunal-practice-direction",
     definition:
-      "Tribunal rules governing procedure including paragraph 10 on expert evidence standards, report format, and the duties of expert witnesses in immigration proceedings.",
+      "Tribunal rules governing procedure. In the First-tier Tribunal, section 9 of the Practice Direction of 1 November 2024 covers expert evidence standards, report format, and the duties of expert witnesses in immigration proceedings.",
   },
   {
     term: "Imputed Political Opinion",

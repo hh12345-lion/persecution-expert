@@ -40,6 +40,24 @@ export default async function PersecutionTypePage({ params }: { params: Promise<
           </p>
         ))}
 
+        {type.sections?.map((section) => (
+          <section key={section.heading} className="mt-8">
+            <h2 className="text-xl font-bold text-[#3c3438]">{section.heading}</h2>
+            {section.paragraphs?.map((p) => (
+              <p key={p.slice(0, 40)} className="mt-4 text-[#4a4246] leading-relaxed">
+                {p}
+              </p>
+            ))}
+            {section.bullets ? (
+              <ul className="mt-4 list-disc space-y-2 pl-6 text-[#4a4246] leading-relaxed">
+                {section.bullets.map((b) => (
+                  <li key={b}>{b}</li>
+                ))}
+              </ul>
+            ) : null}
+          </section>
+        ))}
+
         <h2 className="mt-8 text-xl font-bold text-[#3c3438]">Related Case Types</h2>
         <ul className="mt-4 space-y-2">
           {type.relatedCaseTypes.map((s) => {
