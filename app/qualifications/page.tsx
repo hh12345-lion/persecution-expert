@@ -53,10 +53,12 @@ export default function QualificationsPage() {
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-[#3c3438]">Expert Duties: Immigration Tribunal</h2>
+        {/* Replaced 23 Dec 2026: They must maintain independence and objectivity throughout the instruction process. Expert reports must contain a statement of truth and comply with the Adam Pipe Expert Reports guide (October 2025). */}
         <p className="mt-4 mb-4 text-[#4a4246] leading-relaxed">
           Expert witnesses in immigration proceedings owe their primary duty to the tribunal, not the instructing party.
           They must maintain independence and objectivity throughout the instruction process. Expert reports must contain a
-          statement of truth and comply with the Adam Pipe Expert Reports guide (October 2025).
+          statement of truth and a statement that the expert understands their duty to the tribunal. The Adam Pipe Expert
+          Reports guide (October 2025) is a useful summary of the rules.
         </p>
         <p className="text-[#4a4246] leading-relaxed">
           See our{" "}

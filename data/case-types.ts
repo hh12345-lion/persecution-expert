@@ -22,7 +22,8 @@ export const caseTypes: CaseType[] = [
     content: [
       "First-tier Tribunal (Immigration and Asylum Chamber) appeals are the primary forum for challenging Home Office refusals of asylum claims. Persecution expert reports provide independent analysis of the Convention grounds, actors of persecution, state protection failures, and internal relocation that tribunals require to assess risk on return.",
       "Unlike country-specific expert witnesses who focus on conditions in a single jurisdiction, persecution experts provide the overarching legal and analytical framework applicable across all countries. Reports address whether the appellant faces persecution for a Refugee Convention reason, whether state protection is available, and whether internal relocation provides a viable alternative.",
-      "Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 and the Expert Reports in the Immigration Tribunal guide (October 2025) by Adam Pipe. Early instruction allows 2 to 3 weeks for a standard report.",
+      // Replaced 23 Dec 2026: "Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 and the Expert Reports in the Immigration Tribunal guide (October 2025) by Adam Pipe. Early instruction allows 2 to 3 weeks for a standard report.",
+      "Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024. Adam Pipe's guide, Expert Reports in the Immigration Tribunal (October 2025), is a useful summary. Early instruction allows 2 to 3 weeks for a standard report.",
     ],
     faqs: [
       {

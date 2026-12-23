@@ -145,14 +145,16 @@ export const guides: Guide[] = [
     h1: "Expert Report Standards: A Solicitor's Guide",
     content: [
       "Expert witnesses in immigration proceedings must maintain impartiality. Their primary duty is to the tribunal, not the instructing party. Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
-      "The Expert Reports in the Immigration Tribunal guide (October 2025) by Adam Pipe of No.8 Chambers brings together relevant material to assist in preparing high-quality expert evidence. It covers report structure, letters of instruction, and standards for written and oral evidence.",
+      // Replaced 23 Dec 2026: "The Expert Reports in the Immigration Tribunal guide (October 2025) by Adam Pipe of No.8 Chambers brings together relevant material to assist in preparing high-quality expert evidence. It covers report structure, letters of instruction, and standards for written and oral evidence.",
+      "The Expert Reports in the Immigration Tribunal guide (October 2025) by Adam Pipe of No.8 Chambers brings together relevant material to assist in preparing high-quality expert evidence. It sets out section 9 of the Practice Direction alongside the leading cases on expert duties. It is not issued by the tribunal.",
       "A persecution expert report should contain: qualifications and methodology, sources used, country conditions relevant to the profile, persecution risk analysis, internal relocation analysis, the expert's opinion, and a statement of truth.",
     ],
     faqs: [
       {
         question: "What should a letter of instruction include?",
         answer:
-          "The letter should set out the proceedings, the questions for the expert, relevant documents, the persecution ground, the appellant's profile, and any specific issues for analysis. The Adam Pipe October 2025 guide provides a template and best practice guidance.",
+          // Replaced 23 Dec 2026: "The letter should set out the proceedings, the questions for the expert, relevant documents, the persecution ground, the appellant's profile, and any specific issues for analysis. The Adam Pipe October 2025 guide provides a template and best practice guidance.",
+          "The letter should set out the proceedings, the questions for the expert, relevant documents, the persecution ground, the appellant's profile, and any specific issues for analysis. In the First-tier Tribunal it must include the disputed issues, because the letter is attached to the report.",
       },
       {
         question: "Can the expert go beyond the CPIN?",

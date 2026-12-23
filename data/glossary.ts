@@ -208,7 +208,8 @@ export const glossaryTerms: GlossaryTerm[] = [
     term: "Letter of Instruction",
     slug: "letter-of-instruction",
     definition:
-      "The document sent to an expert setting out the case, questions, and documents. Must comply with Immigration Tribunal Practice Direction and the Adam Pipe October 2025 guide.",
+      // Replaced 23 Dec 2026: "The document sent to an expert setting out the case, questions, and documents. Must comply with Immigration Tribunal Practice Direction and the Adam Pipe October 2025 guide.",
+      "The document sent to an expert setting out the case, questions, and documents. In the First-tier Tribunal it must include the disputed issues and be attached to the report, under paragraph 9.3 of the Practice Direction.",
   },
   {
     term: "Statement of Truth",
